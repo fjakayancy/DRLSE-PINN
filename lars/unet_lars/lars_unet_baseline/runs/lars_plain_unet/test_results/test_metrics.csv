@@ -1,0 +1,2 @@
+split,num_samples,miou,mean_dice,recall,checkpoint,data_dir,split_dir
+test,281.0,0.6876890590601279,0.7596469198112616,0.7363249596658956,runs\lars_plain_unet\best_model.pth,C:\Lyh\unet\lars_unet_baseline\data,

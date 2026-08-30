@@ -1,0 +1,2 @@
+miou,mean_dice,recall,split,num_samples
+0.752620655,0.839125831,0.824680301,val,280

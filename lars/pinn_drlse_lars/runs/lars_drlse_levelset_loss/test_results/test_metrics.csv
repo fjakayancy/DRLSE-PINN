@@ -1,0 +1,2 @@
+split,num_samples,miou,mean_dice,recall,checkpoint,data_dir,split_dir
+test,281.0,0.6832666771662361,0.7591944569401736,0.7483589843318174,runs\lars_drlse_levelset_loss\best_model.pth,C:\Lyh\levelset_pinn_drlse\data,

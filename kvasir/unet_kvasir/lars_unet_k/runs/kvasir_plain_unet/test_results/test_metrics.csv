@@ -1,0 +1,2 @@
+split,num_samples,miou,mean_dice,recall,checkpoint,data_dir,split_dir
+test,100.0,0.8192085683323467,0.8955715127702817,0.8866884792251033,runs\kvasir_plain_unet\best_model.pth,G:\segmentation_data\kvasir-seg,

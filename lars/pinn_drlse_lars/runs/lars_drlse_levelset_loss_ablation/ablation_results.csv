@@ -1,0 +1,5 @@
+case,lambda_ce,lambda_dice,lambda_ls,lambda_pde,best_miou,last_mean_dice,last_ls_loss,last_recall
+baseline_ce_dice,1,1,0,0,0.748987,0.818779,0,0.800247
+ce_dice_ls,1,1,0.5,0,0.737855,0.80786,0.012398,0.771835
+drlse_pde_only,1,1,0,0.05,0.762584,0.843634,0,0.817509
+ls_drlse_full,1,1,0,0.4,0.755779,0.830545,0,0.805254

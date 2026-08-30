@@ -1,0 +1,2 @@
+split,num_samples,miou,mean_dice,recall,checkpoint,data_dir,split_dir
+test,100.0,0.8103982950843177,0.8897699550640493,0.8877806269546464,runs\kvasir_drlse_levelset_loss\best_model.pth,C:\Lyh\kvasir-seg,
